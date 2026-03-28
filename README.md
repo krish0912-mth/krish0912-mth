@@ -4,9 +4,9 @@
 
 Email Me 👉 ✉️ **krishshrivastava55@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** MANISH BANK PROJECT
+- 🔭 **I’m currently working on:** KRISH BANK PROJECT
 - 🌱 **I’m currently learning:** DSA AND MERN STACK
-- 👯 **I’m looking to collaborate on:** MANISH BANK PROJECT 
+- 👯 **I’m looking to collaborate on:** KRISH BANK PROJECT 
 - 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** krishshrivastava55@gmail.com
